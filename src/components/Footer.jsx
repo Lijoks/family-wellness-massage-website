@@ -1,0 +1,45 @@
+import React from 'react'
+import './Footer.css'
+
+function Footer() {
+  const currentYear = new Date().getFullYear()
+  
+  return (
+    <footer className="footer">
+      <div className="footer-container">
+        <div className="footer-content">
+          <div className="footer-section">
+            <h4>Family Wellness</h4>
+            <p>Massage Therapy</p>
+          </div>
+          <div className="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#faq">FAQ</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div className="footer-section">
+            <h4>Contact Us</h4>
+            <p>9876 Main Street, Suite 123</p>
+            <p>Mainland, ML12345</p>
+            <p>Phone: 987.654.3210</p>
+          </div>
+          <div className="footer-section">
+            <h4>Hours</h4>
+            <p>Monday - Sunday</p>
+            <p>9:00 AM - 6:00 PM</p>
+          </div>
+        </div>
+        <div className="footer-bottom">
+          <p>&copy; {currentYear} Family Wellness Massage Therapy. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  )
+}
+
+export default Footer

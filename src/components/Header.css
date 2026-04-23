@@ -1,0 +1,113 @@
+.header {
+  background-color: #ffffff;
+  color: white;
+  padding: 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 20px 0;
+}
+
+.logo-section {
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+.logo-section h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.25rem;
+  color: rgb(197, 30, 108);
+}
+
+.tagline {
+  font-size: 1rem;
+  letter-spacing: 4px;
+  color: #8e9092;
+  text-transform: uppercase;
+}
+
+.nav-menu {
+  background-color: #1a252f;
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  padding: 0;
+}
+
+.nav-menu ul {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+  display: flex;
+  list-style: none;
+  justify-content: space-between;
+}
+
+.nav-menu li {
+  flex: 1;
+  text-align: center;
+}
+
+.nav-menu a {
+  display: block;
+  color: #ecf0f1;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  padding: 1.2rem 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-menu a:hover {
+  background-color: rgb(197, 30, 108);
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .logo-section h1 {
+    font-size: 2rem;
+  }
+  
+  .tagline {
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+  }
+  
+  .nav-menu a {
+    font-size: 0.85rem;
+    padding: 1rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-container {
+    padding: 1rem 15px 0;
+  }
+  
+  .logo-section {
+    text-align: center;
+  }
+  
+  .logo-section h1 {
+    font-size: 1.8rem;
+  }
+  
+  .nav-menu ul {
+    flex-wrap: wrap;
+  }
+  
+  .nav-menu li {
+    flex: 1 1 auto;
+    min-width: 50%;
+  }
+  
+  .nav-menu a {
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    padding: 0.75rem 0;
+  }
+}
